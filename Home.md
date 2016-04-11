@@ -9,6 +9,6 @@ Sellaporter is a tool for rapid development and deployment of static sales pages
 
 ## What's In This Wiki
 
-1. [[Building Sales Pages with Sellaporter|building-pages]]
-2. [[Developer Guide|developers]]
-3. [[WordPress Feature Reference|wordpress-reference]]
+1. [[Building Sales Pages with Sellaporter|Building-Sales-Pages-with-Sellaporter]]
+2. [[Developer Guide|Developers]]
+3. [[WordPress Feature Reference|Wordpress-Feature-Reference]]
