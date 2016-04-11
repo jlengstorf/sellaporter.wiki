@@ -2,7 +2,7 @@ To create your first Sellaporter sales page, follow this guide.
 
 **NOTE:** This guide assumes that Sellaporter is already installed and configured in your WordPress install. If you need help with this, see the [[installing Sellaporter on WordPress|WordPress:-Installing-Sellaporter]] guide.
 
-## Table of contents
+## Table of Contents
 
   * [Step 1: Create a New Sales Page](#step-1-create-a-new-sales-page)
   * [Step 2: Configure the Sales Page](#step-2-configure-the-sales-page)
