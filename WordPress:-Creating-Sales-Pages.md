@@ -2,6 +2,19 @@ To create your first Sellaporter sales page, follow this guide.
 
 **NOTE:** This guide assumes that Sellaporter is already installed and configured in your WordPress install. If you need help with this, see the [[installing Sellaporter on WordPress|WordPress:-Installing-Sellaporter]] guide.
 
+## Table of contents
+
+	* [Step 1: Create a New Sales Page](#step-1-create-a-new-sales-page)
+	* [Step 2: Configure the Sales Page](#step-2-configure-the-sales-page)
+		* [Page Settings](#page-settings)
+		* [Launch Settings](#launch-settings)
+			* [How Launch Phases Work](#how-launch-phases-work)
+			* [How to Add Custom Launch Phases](#how-to-add-custom-launch-phases)
+		* [Popover Settings](#popover-settings)
+		* [Floating Bar Settings](#floating-bar-settings)
+			* [Enabling the Floating Bar](#enabling-the-floating-bar)
+			* [Customizing the Floating Bar Call to Action](#customizing-the-floating-bar-call-to-action)
+
 ## Step 1: Create a New Sales Page
 
 On your WordPress dashboard, click `Pages > Add New`.
