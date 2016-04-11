@@ -22,6 +22,8 @@ First, click into the "Settings" tab at the left-hand side of the content editin
 
 If you want to display an image at the bottom of the sales page, you can upload it here.
 
+![bottom image](https://s3.amazonaws.com/f.cl.ly/items/192J2c3E3n2a1W342d01/Screen%20Shot%202016-04-11%20at%201.30.03%20PM.png?v=4870600c)
+
 ### Launch Settings
 
 **NOTE:** This is one of the more important sections on a Sellaporter phase. Without these settings, the time-aware portion of the page will not work, and it will likely cause display issues.
