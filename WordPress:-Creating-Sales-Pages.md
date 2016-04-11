@@ -1,8 +1,4 @@
-To create your first Sellaporter sales page, follow this guide.
-
-**NOTE:** This guide assumes that Sellaporter is already installed and configured in your WordPress install. If you need help with this, see the [[installing Sellaporter on WordPress|WordPress:-Installing-Sellaporter]] guide.
-
-## Table of Contents
+## What's in This Document
 
   * [Step 1: Create a New Sales Page](#step-1-create-a-new-sales-page)
   * [Step 2: Configure the Sales Page](#step-2-configure-the-sales-page)
@@ -14,6 +10,16 @@ To create your first Sellaporter sales page, follow this guide.
     * [Floating Bar Settings](#floating-bar-settings)
       * [Enabling the Floating Bar](#enabling-the-floating-bar)
       * [Customizing the Floating Bar Call to Action](#customizing-the-floating-bar-call-to-action)
+  * [Step 3: Add Content to the Sales Page](#step-3-add-content-to-the-sales-page)
+    * [Configuring Content Blocks](#configuring-content-blocks)
+    * [Content Block Settings](#content-block-settings)
+    * [Reordering Content Blocks](#reordering-content-blocks)
+
+To create your first Sellaporter sales page, follow this guide.
+
+**NOTE:** This guide assumes that Sellaporter is already installed and configured in your WordPress install. If you need help with this, see the [[installing Sellaporter on WordPress|WordPress:-Installing-Sellaporter]] guide.
+
+
 
 ## Step 1: Create a New Sales Page
 
@@ -92,3 +98,29 @@ To enable the floating bar, check the "Show the floating bar?" box.
 The floating bar nav also supports a call to action button. Each phase can have its own call to action, or one call to action can be specified for multiple phases.
 
 ![floating bar cta](https://s3.amazonaws.com/f.cl.ly/items/3A2z132v070E0b1k1F2d/Screen%20Shot%202016-04-11%20at%201.28.06%20PM.png?v=3f1512df)
+
+## Step 3: Add Content to the Sales Page
+
+To add content to the sales page, click the "Sales Page Content" tab at the left-hand side of the content area.
+
+### Configuring Content Blocks
+
+Next, click the "Add Section" button and choose which type of block you'd like to add.
+
+![add a content block](https://s3.amazonaws.com/f.cl.ly/items/0Z0O3W272t2k3P3q323N/Screen%20Shot%202016-04-11%20at%202.42.38%20PM.png?v=1284e6c4)
+
+### Content Block Settings
+
+Each block has settings, which allow you to choose which phases should display this block, and whether or not to include it in the floating nav bar.
+
+![content block settings](https://s3.amazonaws.com/f.cl.ly/items/3K440L1b2M0W2Y3j2o2G/Screen%20Shot%202016-04-11%20at%202.45.33%20PM.png?v=0744507b)
+
+Some blocks have additional settings. See each blocks wiki page for details.
+
+### Reordering Content Blocks
+
+Content blocks can be dragged and dropped into any order, as needed.
+
+![content reordering](https://s3.amazonaws.com/f.cl.ly/items/2e2G3S0n2v0a190m1v0f/sp-reordering.gif?v=4d3507ac)
+
+**NOTE:** To make reordering easier, collapse the blocks first. Click the top bar of a block to toggle its collapsed state.
