@@ -1,2 +1,0 @@
-* TKTK
-* TKTK
